@@ -92,7 +92,7 @@ _Command group_: `az iot device c2d-message`
 
 #### DPS Enrollment
 
-__Command group_: `az iot dps enrollment`
+_Command group_: `az iot dps enrollment`
 
 `az iot dps enrollment create`
 `az iot dps enrollment show`
@@ -102,7 +102,7 @@ __Command group_: `az iot dps enrollment`
 
 #### DPS Enrollment Group
 
-__Command group_: `az iot dps enrollment-group`
+_Command group_: `az iot dps enrollment-group`
 
 `az iot dps enrollment-group create`
 `az iot dps enrollment-group show`
@@ -112,7 +112,7 @@ __Command group_: `az iot dps enrollment-group`
 
 #### DPS Registration
 
-__Command group_: `az iot dps registration`
+_Command group_: `az iot dps registration`
 
 `az iot dps registration show`
 `az iot dps registration list`
