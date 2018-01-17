@@ -90,7 +90,7 @@ _Command group_: `az iot device c2d-message`
 `az iot device c2d-message abandon`  
 `az iot device c2d-message reject`  
 
-#### DPS Enrollment
+#### DPS Enrollment _(Coming soon)_
 
 _Command group_: `az iot dps enrollment`
 
@@ -100,7 +100,7 @@ _Command group_: `az iot dps enrollment`
 `az iot dps enrollment update`  
 `az iot dps enrollment delete`  
 
-#### DPS Enrollment Group
+#### DPS Enrollment Group _(Coming soon)_
 
 _Command group_: `az iot dps enrollment-group`
 
@@ -110,7 +110,7 @@ _Command group_: `az iot dps enrollment-group`
 `az iot dps enrollment-group update`  
 `az iot dps enrollment-group delete`  
 
-#### DPS Registration
+#### DPS Registration _(Coming soon)_
 
 _Command group_: `az iot dps registration`
 
