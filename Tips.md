@@ -20,7 +20,7 @@ The following should work with _Bash_:
 
 The following should work with _CMD/Powershell_:
 
-`az iot hub device-twin update -n myhub -d sensor1 --set tags="{\"location\":{\"region\":\"US\"}}"`
+`az iot hub device-twin update -n myhub -d sensor1 --set tags='{\"location\":{\"region\":\"US\"}}'`
 
 `az iot hub device-twin update -n myhub -d sensor1 --set tags="{'location':{'region':'US'}}"`
 
