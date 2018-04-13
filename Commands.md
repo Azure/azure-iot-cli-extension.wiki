@@ -1,8 +1,6 @@
 ### Attention
 :exclamation:
-Official Docs are now located here:
-https://docs.microsoft.com/en-us/cli/azure/ext/azure-cli-iot-ext/iot?view=azure-cli-latest
-
+Official Docs are now [located here](https://docs.microsoft.com/en-us/cli/azure/ext/azure-cli-iot-ext/iot?view=azure-cli-latest)
 
 #### Important
 Append `--help` or `-h` to a command group or command for more information.
