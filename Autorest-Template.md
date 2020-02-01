@@ -2,7 +2,7 @@ The CLI IoT extension makes heavy use of swagger specs via [autorest](https://gi
 
 Below is an example autorest config template to place in a ```config.md```
 
-# My API
+# IoT extension SDK
 > see https://aka.ms/autorest
 
 ## Configuration
