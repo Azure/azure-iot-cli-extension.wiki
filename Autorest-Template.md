@@ -13,6 +13,7 @@ namespace: <namespace>
 
 python:
   - output-folder: Azure.Python
-    azure-arm: true
+    azure-arm: false
     license-header: MICROSOFT_MIT
+    add-credentials: true
 ```
