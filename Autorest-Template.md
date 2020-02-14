@@ -9,11 +9,14 @@ Below is an example autorest config template to place in a ```config.md```
 
 ```yaml
 input-file: <input swagger>.json
-namespace: <namespace>
 
+python-mode: create
 python:
-  - output-folder: Azure.Python
-    azure-arm: false
-    license-header: MICROSOFT_MIT
+    namespace: <namespace>
+    output-folder: iothub
+    license-header: MICROSOFT_MIT_NO_VERSION
+    azure-arm: true
     add-credentials: true
+    basic-setup-py: true
+    payload-flattening-threshold: 2
 ```
