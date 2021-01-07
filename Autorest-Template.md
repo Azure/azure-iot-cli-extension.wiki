@@ -13,10 +13,12 @@ input-file: <input swagger>.json
 python-mode: create
 python:
     namespace: <namespace>
-    output-folder: iothub
+    output-folder: sdk
     license-header: MICROSOFT_MIT_NO_VERSION
     azure-arm: true
     add-credentials: true
     basic-setup-py: true
     payload-flattening-threshold: 2
+    clear-output-folder: true
+    no-namespace-folders: true
 ```
