@@ -44,8 +44,6 @@ The following should work with _CMD_:
 
 `az iot hub device-twin update -n myhub -d sensor1 --set tags="{\"location\":{\"region\":\"US\"}}"`
 
-`az iot hub device-twin update -n myhub -d sensor1 --set tags="{'location':{'region':'US'}}"`
-
 
 **Tip#3**
 
