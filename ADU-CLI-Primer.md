@@ -1,4 +1,4 @@
-# ✨ Azure Device Update Command Line Interface (ADU CLI) ✨ - Preview
+# ✨ Azure Device Update Command Line Interface (ADU CLI) ✨ - Bug Bash Preview
 
 ```
 digimaun@host:~$ az iot device-update --help
@@ -46,9 +46,9 @@ Please let us know how we are doing: https://aka.ms/azureclihats
 
 Please start by reading the instructions [written here](https://gist.github.com/digimaun/1b0bc5a0b9e01835468197af4a459eb8). Remember that `--help` and `--debug` are your friends.
 
-Download the latest [_in-work preview_ package](https://aducli.blob.core.windows.net/preview/azure_iot-255.200.3-py3-none-any.whl) encompassing both data and control plane.
+Download the latest [_in-work preview_ package](https://aducli.blob.core.windows.net/preview/azure_iot-255.200.3-py3-none-any.whl) encompassing both data-plane and control-plane.
 
-Package KPIs (may include 1 or more entries).
+Bug bash package KPIs (may include 1 or more entries).
 ```
 filename: azure_iot-255.200.3-py3-none-any.whl
 extension: azure-iot
@@ -68,7 +68,7 @@ You can install directly from the above backing link URL or download the `.whl` 
 
 ## Command Guide
 
-:robot: If you have not already logged in, do so now by running `az login`.
+:robot: If you have not already logged in, do so now by running `az login`. If you are using `cloudshell` **make sure** to to run `az login` again to avoid a [known issue](#Known-Issues).
 
 :robot: Ensure your desired subscription is activated as default by running `az account set --subscription '<name or Id of sub>'`
 
@@ -663,3 +663,7 @@ az iot device-update device deployment delete -n test-adu-35d878a5c16248 -i myin
 
 az iot device-update device deployment delete -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --deployment-id mydeployment1002 --cid cdad9d100395aba0a920525b4fe6ac24c6c7ad44
 ```
+
+## Known Issues
+
+Using data-plane commands on cloudshell without running `az login` _again_ will net an MSI provider 400 error. This is because cloudshell needs to explicitly allow the ADU JWT audience Id.
