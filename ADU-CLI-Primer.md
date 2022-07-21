@@ -68,7 +68,7 @@ You can install directly from the above backing link URL or download the `.whl` 
 
 ## Command Guide
 
-:robot: If you have not already logged in, do so now by running `az login`. If you are using `cloudshell` **make sure** to to run `az login` again to avoid a [known issue](#Known-Issues).
+:robot: If you have not already logged in, do so now by running `az login`. If you are using `cloudshell` **make sure** to run `az login` again to avoid a [known issue](#Known-Issues).
 
 :robot: Ensure your desired subscription is activated as default by running `az account set --subscription '<name or Id of sub>'`
 
