@@ -36,15 +36,35 @@ Please let us know how we are doing: https://aka.ms/azureclihats
 
 1. ~~Full control plane support.~~ [Available in `azure-iot` `v0.16.0`+]
 
-2. Full data plane support. [Feature complete, working towards 'code complete' and iterating via feedback and emergent issues]
+2. Full data plane support. [Work In Progress. Feature complete working towards 'code complete' and iterating via feedback and emergent issues.]
 
-3. Import update manifest utilities [generation, validation].
+3. Import update manifest utilities [Generation, Validation].
 
 ***
 
 ## Installation
 
-Please start by reading the instructions [written here](https://gist.github.com/digimaun/1b0bc5a0b9e01835468197af4a459eb8). Re-iterate that `--help` is your friend (as well as `--debug`).
+Please start by reading the instructions [written here](https://gist.github.com/digimaun/1b0bc5a0b9e01835468197af4a459eb8). Remember that `--help` and `--debug` are your friends.
+
+Download the latest [_in-work preview_ package](https://aducli.blob.core.windows.net/preview/azure_iot-255.200.3-py3-none-any.whl) encompassing both data and control plane.
+
+Package KPIs (may include 1 or more entries).
+```
+filename: azure_iot-255.200.3-py3-none-any.whl
+extension: azure-iot
+version: 255.200.3
+SHA256: CCE919873E4E96CF6D538015232DDA017826CD950AEF5494F8C2F45C2535DACE
+MD5: E89C43091D0379E97FFBD9BE21DC5BCC
+```
+
+You can install directly from the above backing link URL or download the `.whl` package locally.
+
+- Ensure you have Azure CLI 2.30.0 or greater installed. Use `az --version` to check.
+- See existing Az CLI extension installations with `az extension list`
+- Remove any existing `azure-iot` installations if they exist via `az extension remove --name azure-iot`
+- Install the in-work preview package provided by these instructions via `az extension add --source <URL or local file path to .whl> -y`
+- After the install use `az extension list` again to verify the extension name & version.
+
 
 ## Command Guide
 
