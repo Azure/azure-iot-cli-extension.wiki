@@ -53,8 +53,8 @@ Package KPIs (may include 1 or more entries).
 filename: azure_iot-255.200.3-py3-none-any.whl
 extension: azure-iot
 version: 255.200.3
-SHA256: CCE919873E4E96CF6D538015232DDA017826CD950AEF5494F8C2F45C2535DACE
-MD5: E89C43091D0379E97FFBD9BE21DC5BCC
+SHA256: 20D35FAE583D869453F51CB0DC0F8BB6FB5821CD166BB3955ED43672AE26D4DF
+MD5: 90BC61887CDEA858DDD51EB9AF89F28E
 ```
 
 You can install directly from the above backing link URL or download the `.whl` package locally.
