@@ -116,13 +116,13 @@ az iot hub create --name MyDeviceUpdateIoTHub -g MyDeviceUpdateRG
 az storage account create -n deviceupdatestorage -g MyDeviceUpdateRG`
 ```
 
-Create an instance on the account. The IoT Hub can exist in any subscription, just provide an explicit `--subscription` for the respective `show` command.
+Create an instance on the account. The IoT Hub can exist in any subscription, just provide an explicit `--subscription` for the respective `show` command if your target hub is in a different subscription compared to the default activated one.
 
 ```
 az iot device-update instance create -n test-adu-35d878a5c16248 -i myinstance1 --iothub-ids $(az iot hub show -n MyDeviceUpdateIoTHub --subscription 1c9af29c-c73a-44a9-bbc4-2aafc5c3f1e1 --query id -o tsv)
 ```
 
-Create an instance with diagnostics enabled. The storage account can exist in any subscription, just provide an explicit `--subscription` for the respective `show` command.
+Create an instance with diagnostics enabled. The storage account can exist in any subscription, just provide an explicit `--subscription` for the respective `show` command if your target storage account is in a different subscription compared to the default activated one.
 
 ```
 az iot device-update instance create -n test-adu-35d878a5c16248 -i myinstance1 --iothub-ids $(az iot hub show -n MyDeviceUpdateIoTHub --subscription 1c9af29c-c73a-44a9-bbc4-2aafc5c3f1e1 --query id -o tsv) --enable-diagnostics --diagnostic-storage-id $(az storage account show -n deviceupdatestorage -o tsv --query id)
