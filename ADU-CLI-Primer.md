@@ -544,14 +544,14 @@ az iot device-update device class list -n test-adu-35d878a5c16248 -i myinstance1
 az iot device-update device class list -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --filter "compatProperties/manufacturer eq 'Contoso'"
 ```
 
-Show the details of a device class. When used **in conjunction** with `--group-id`, this command supports multiple flags to modify the operation and see different views of a class. The flags include `--update-compliance`, `--installable-updates` and `--best-update`.
+Show the details of a device class or device class subgroup. This command supports multiple flags to modify the operation and see different views of a class. When used **in conjunction** with `--group-id` the flags `--update-compliance` and `--best-update` can be used.
 
 ```
 az iot device-update device class show -n test-adu-35d878a5c16248 -i myinstance1 --class-id cdad9d100395aba0a920525b4fe6ac24c6c7ad44
 
-az iot device-update device class show -n test-adu-35d878a5c16248 -i myinstance1 --class-id cdad9d100395aba0a920525b4fe6ac24c6c7ad44 --gid MyGroup --best-update
+az iot device-update device class show -n test-adu-35d878a5c16248 -i myinstance1 --class-id cdad9d100395aba0a920525b4fe6ac24c6c7ad44 --installable-updates
 
-az iot device-update device class show -n test-adu-35d878a5c16248 -i myinstance1 --class-id cdad9d100395aba0a920525b4fe6ac24c6c7ad44 --gid MyGroup --installable-updates
+az iot device-update device class show -n test-adu-35d878a5c16248 -i myinstance1 --class-id cdad9d100395aba0a920525b4fe6ac24c6c7ad44 --gid MyGroup --best-update
 
 az iot device-update device class show -n test-adu-35d878a5c16248 -i myinstance1 --class-id cdad9d100395aba0a920525b4fe6ac24c6c7ad44 --gid MyGroup --update-compliance
 ```
