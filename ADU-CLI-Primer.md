@@ -134,6 +134,8 @@ Once your instance is created you can view its properties at anytime
 az iot device-update instance show -n test-adu-35d878a5c16248 -i myinstance1
 ```
 
+You can checkout the ADU infra/control-plane reference docs at anytime [here](https://docs.microsoft.com/en-us/cli/azure/iot/device-update?view=azure-cli-latest)
+
 ### ❗ Role assignment for data plane access
 
 Assigning a privileged role to the target principal needing data-plane access is a requirement.
