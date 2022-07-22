@@ -34,7 +34,7 @@ Please let us know how we are doing: https://aka.ms/azureclihats
 
 ***
 
-1. ~~Full control plane support.~~ [Available in `azure-iot` `v0.16.0`+]
+1. [~~Full control plane support.~~](https://docs.microsoft.com/en-us/cli/azure/iot/device-update?view=azure-cli-latest) [Available in `azure-iot` `v0.16.0`+]
 
 2. Full data plane support. [Work In Progress. Feature complete working towards 'code complete' and iterating via feedback and emergent issues.]
 
@@ -134,7 +134,7 @@ Once your instance is created you can view its properties at anytime
 az iot device-update instance show -n test-adu-35d878a5c16248 -i myinstance1
 ```
 
-You can checkout the ADU infra/control-plane reference docs at anytime [here](https://docs.microsoft.com/en-us/cli/azure/iot/device-update?view=azure-cli-latest)
+The rest of this document will focus on data-plane, but you can checkout the ADU infra/control-plane reference docs at anytime [here](https://docs.microsoft.com/en-us/cli/azure/iot/device-update?view=azure-cli-latest).
 
 ### ❗ Role assignment for data plane access
 
