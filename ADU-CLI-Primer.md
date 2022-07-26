@@ -625,15 +625,15 @@ Show the details of a deployment by device group or class subgroup including sta
 ```
 # By group
 
-az iot device-update device deployment show -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --deployment mydeployment1002
+az iot device-update device deployment show -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --deployment-id mydeployment1002
 
-az iot device-update device deployment show -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --deployment mydeployment1002 --status
+az iot device-update device deployment show -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --deployment-id mydeployment1002 --status
 
 # By class subgroup
 
-az iot device-update device deployment show -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --cid cdad9d100395aba0a920525b4fe6ac24c6c7ad44 --deployment mydeployment1002
+az iot device-update device deployment show -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --cid cdad9d100395aba0a920525b4fe6ac24c6c7ad44 --deployment-id mydeployment1002
 
-az iot device-update device deployment show -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --cid cdad9d100395aba0a920525b4fe6ac24c6c7ad44 --deployment mydeployment1002 --status
+az iot device-update device deployment show -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --cid cdad9d100395aba0a920525b4fe6ac24c6c7ad44 --deployment-id mydeployment1002 --status
 ```
 
 List devices in a device class subgroup deployment along with their state. Useful for getting a list of failed devices. This command supports an optional filter.
@@ -649,13 +649,13 @@ az iot device-update device deployment list-devices -n test-adu-35d878a5c16248 -
 Retry a device class subgroup deployment
 
 ```
-az iot device-update device deployment retry -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --deployment mydeployment1002 --cid cdad9d100395aba0a920525b4fe6ac24c6c7ad44
+az iot device-update device deployment retry -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --deployment-id mydeployment1002 --cid cdad9d100395aba0a920525b4fe6ac24c6c7ad44
 ```
 
 Cancel a device class subgroup deployment
 
 ```
-az iot device-update device deployment cancel -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --deployment mydeployment1002 --cid cdad9d100395aba0a920525b4fe6ac24c6c7ad44
+az iot device-update device deployment cancel -n test-adu-35d878a5c16248 -i myinstance1 --gid MyGroup --deployment-id mydeployment1002 --cid cdad9d100395aba0a920525b4fe6ac24c6c7ad44
 ```
 
 Delete a deployment by device group or class subgroup
