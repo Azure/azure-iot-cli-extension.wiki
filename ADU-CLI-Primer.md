@@ -36,9 +36,9 @@ Please let us know how we are doing: https://aka.ms/azureclihats
 
 1. [~~Full control plane support.~~](https://docs.microsoft.com/en-us/cli/azure/iot/device-update?view=azure-cli-latest) [Available in `azure-iot` `v0.16.0`+]
 
-2. Full data plane support. [Work In Progress. Feature complete working towards 'code complete' and iterating via feedback and emergent issues.]
+2. [~~Full data plane support.~~](https://docs.microsoft.com/en-us/cli/azure/iot/device-update?view=azure-cli-latest) [Available in `azure-iot` `v0.17.0`+]
 
-3. Import update manifest utilities [Generation, Validation].
+3. Import update manifest utilities [Generation, Stage].
 
 ***
 
