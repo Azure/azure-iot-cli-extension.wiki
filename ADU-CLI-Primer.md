@@ -1,4 +1,4 @@
-# ✨ Azure Device Update Command Line Interface (ADU CLI) ✨ - Bug Bash Preview
+# ✨ Azure Device Update Command Line Interface (ADU CLI) ✨ - Preview
 
 ```
 digimaun@host:~$ az iot device-update --help
@@ -46,7 +46,7 @@ Please let us know how we are doing: https://aka.ms/azureclihats
 
 Please start by reading the instructions [written here](https://gist.github.com/digimaun/1b0bc5a0b9e01835468197af4a459eb8). Remember that `--help` and `--debug` are your friends.
 
-Download the latest [_in-work preview_ package](https://aducli.blob.core.windows.net/preview/azure_iot-255.200.3-py3-none-any.whl) encompassing both data-plane and control-plane.
+~~Download the latest [_in-work preview_ package](https://aducli.blob.core.windows.net/preview/azure_iot-255.200.3-py3-none-any.whl) encompassing both data-plane and control-plane.~~ You can now install the latest `azure-iot` extension to enable the ADU command groups.
 
 Bug bash package KPIs (may include 1 or more entries).
 ```
