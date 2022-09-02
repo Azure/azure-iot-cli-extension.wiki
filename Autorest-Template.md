@@ -2,10 +2,10 @@ The CLI IoT extension makes heavy use of swagger specs via [autorest](https://gi
 
 ## Sample command
 
-Run this command from the same location as the readme.md file that you will use to generate the sdk. The sdk should be generated in a new folder `sdk`. This uses autorest core version 3.8.4 and python version 5.19.0.
+Run this command from the same location as the readme.md file that you will use to generate the sdk. The sdk should be generated in a new folder `sdk`. This uses autorest core version 3.9.2 and python version 5.19.0.
 
 ```
-autorest .\readme.md --python --basic-setup-py --python-sdks-folder=./sdk --python3-only --package-version=0.0.1 --use=@autorest/python@5.19.0 --version=3.8.4
+autorest .\readme.md --python --basic-setup-py --python-sdks-folder=./sdk --python3-only --package-version=0.0.1 --use=@autorest/python@5.19.0 --version=3.9.2
 ```
 
 Below is an example autorest config template to place in a ```config.md```
