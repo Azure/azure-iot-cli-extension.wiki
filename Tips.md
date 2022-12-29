@@ -72,4 +72,10 @@ To see more data and debug information from running commands append the `--debug
 
 **Tip#5**
 
-### Use backslash properly for command continuation
+#### Use quotation mark properly for command continuation
+
+When you work with Azure CLI commands, be aware of how your shell uses quotation marks and escapes characters.
+
+For example, when the command contains inline json such as:
+
+`{ "key" : "value" }`
