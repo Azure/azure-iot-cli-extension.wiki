@@ -72,4 +72,4 @@ To see more data and debug information from running commands append the `--debug
 
 **Tip#5**
 
-## Use backslash properly for command continuation
+### Use backslash properly for command continuation
