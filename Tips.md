@@ -78,4 +78,4 @@ When you work with Azure CLI commands, be aware of how your shell uses quotation
 
 For example, when the command contains inline json such as:
 
-`{ "key" : "value" }`
+`{"key" : "value"}`
