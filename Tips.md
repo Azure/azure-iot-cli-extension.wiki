@@ -69,3 +69,7 @@ _CMD_:
 **Tip#4**
 
 To see more data and debug information from running commands append the `--debug` switch to the command before executing.
+
+**Tip#5**
+
+## Use backslash properly for command continuation
