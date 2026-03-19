@@ -18,7 +18,7 @@ Out of scope:
 ## High-Level Flow
 
 The typical GA release flow follows this sequence:
-<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/723a90ce-b771-4fd5-94c8-aa72f7fadf5f" />
+<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/d25f7800-79a5-4930-a445-c04ce07006a8" />
 
 1. Service team publishes new swagger (API version)
 2. Python SDK is generated and published to PyPI
